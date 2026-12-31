@@ -1,8 +1,8 @@
 # YZP105 – Akıllı Kampüs Rehberi
 
-**Proje sahibi:** Mete Gündoğdu
-**Öğrenci grubu:** Çift (öğrenci numarasının son rakamı 6)
-**Hedef:** Kütüphane (K)
+**Proje sahibi:** Mete Gündoğdu<br>
+**Öğrenci grubu:** Çift (öğrenci numarasının son rakamı 6)<br>
+**Hedef:** Kütüphane (K)<br>
 **Kapalı bağlantı:** D – K
 
 ## Çalışmanın amacı

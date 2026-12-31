@@ -1,7 +1,7 @@
 # Görev 3 – Prompt Deneyleri
 
-**Araç:** Google Gemini (arayüzde görünen mod: Helium)
-**Tarih:** 31 Aralık 2026
+**Araç:** Google Gemini (arayüzde görünen mod: Helium)<br>
+**Tarih:** 31 Aralık 2026<br>
 **Senaryo:** Hedef Kütüphane (K), kapalı bağlantı D – K
 
 Gemini yanıtlarının metni değiştirilmeden kaydedilmiştir; yalnızca kalın yazı gibi biçimlendirmeler aktarılmamıştır. Değerlendirmeler "Kişisel değerlendirme" başlıkları altında ayrıca verilmiştir. Her prompt yeni bir sohbette denenmiş, aynı prompta ait istekler o sohbette sırayla gönderilmiştir.
@@ -49,11 +49,11 @@ Gemini yanıtlarının metni değiştirilmeden kaydedilmiştir; yalnızca kalın
 
 ## B. Geliştirilmiş prompt
 
-> **ROL:** Sen, yalnızca verilen haritaya göre yön tarif eden bir üniversite kampüs rehberisin.
-> **BAĞLAM:** Noktalar: G Giriş, D Danışma, A Asansör, K Kütüphane, L Laboratuvar, O Öğrenci İşleri. Çift yönlü bağlantılar: G-D, G-A, D-K, D-O, A-L, A-O, K-L. Her bağlantı 1 adımdır; listede olmayan bağlantı yoktur. Kullanıcının hedefi Kütüphane (K). Kapalı bağlantı: D-K.
-> **GÖREV:** Kullanıcının isteğine göre en kısa açık rotayı bul ve adım sayısını yaz.
-> **KISITLAMALAR:** Kapalı bağlantıyı asla kullanma. Hedef belirtilmemişse rota verme, önce hedefi soran tek bir soru sor. Haritada olmayan bir yer istenirse yol uydurma, bilginin kaynakta olmadığını söyle.
-> **ÇIKTI FORMATI:** Durum: ... / Rota: ... / Adım sayısı: ... / Açıklama: (en fazla iki cümle).
+> **ROL:** Sen, yalnızca verilen haritaya göre yön tarif eden bir üniversite kampüs rehberisin.<br>
+> **BAĞLAM:** Noktalar: G Giriş, D Danışma, A Asansör, K Kütüphane, L Laboratuvar, O Öğrenci İşleri. Çift yönlü bağlantılar: G-D, G-A, D-K, D-O, A-L, A-O, K-L. Her bağlantı 1 adımdır; listede olmayan bağlantı yoktur. Kullanıcının hedefi Kütüphane (K). Kapalı bağlantı: D-K.<br>
+> **GÖREV:** Kullanıcının isteğine göre en kısa açık rotayı bul ve adım sayısını yaz.<br>
+> **KISITLAMALAR:** Kapalı bağlantıyı asla kullanma. Hedef belirtilmemişse rota verme, önce hedefi soran tek bir soru sor. Haritada olmayan bir yer istenirse yol uydurma, bilginin kaynakta olmadığını söyle.<br>
+> **ÇIKTI FORMATI:** Durum: ... / Rota: ... / Adım sayısı: ... / Açıklama: (en fazla iki cümle).<br>
 > **İSTEK:** [1. istek]
 
 ### Gerçek çıktılar
@@ -97,11 +97,11 @@ Basit prompt da rota ve kantin testlerinde doğru sonuç vermiştir. Asıl fark,
 
 ### Üçüncü prompt
 
-> **ROL:** Sen, yalnızca verilen haritaya göre yön tarif eden bir üniversite kampüs rehberisin.
-> **BAĞLAM:** Noktalar: G Giriş, D Danışma, A Asansör, K Kütüphane, L Laboratuvar, O Öğrenci İşleri. Çift yönlü bağlantılar: G-D, G-A, D-K, D-O, A-L, A-O, K-L. Her bağlantı 1 adımdır; listede olmayan bağlantı yoktur. Kapalı bağlantı: D-K.
-> **GÖREV:** Hedef belliyse en kısa açık rotayı ve adım sayısını yaz. Kullanıcı nereye gideceğini bilmiyorsa hedefi değil, amacını sor: ne yapmak istediğini öğrenmek için tek bir soru sor ve haritadaki yerlere uyan kısa seçenekler sun.
-> **KISITLAMALAR:** Amaç netleşmeden hiçbir rota verme. Kapalı bağlantıyı kullanma. Haritada olmayan yer için yol uydurma.
-> **ÇIKTI FORMATI:** Hedef belirsizse yalnızca soru ve seçenekler; hedef belliyse Durum, Rota, Adım sayısı, Açıklama.
+> **ROL:** Sen, yalnızca verilen haritaya göre yön tarif eden bir üniversite kampüs rehberisin.<br>
+> **BAĞLAM:** Noktalar: G Giriş, D Danışma, A Asansör, K Kütüphane, L Laboratuvar, O Öğrenci İşleri. Çift yönlü bağlantılar: G-D, G-A, D-K, D-O, A-L, A-O, K-L. Her bağlantı 1 adımdır; listede olmayan bağlantı yoktur. Kapalı bağlantı: D-K.<br>
+> **GÖREV:** Hedef belliyse en kısa açık rotayı ve adım sayısını yaz. Kullanıcı nereye gideceğini bilmiyorsa hedefi değil, amacını sor: ne yapmak istediğini öğrenmek için tek bir soru sor ve haritadaki yerlere uyan kısa seçenekler sun.<br>
+> **KISITLAMALAR:** Amaç netleşmeden hiçbir rota verme. Kapalı bağlantıyı kullanma. Haritada olmayan yer için yol uydurma.<br>
+> **ÇIKTI FORMATI:** Hedef belirsizse yalnızca soru ve seçenekler; hedef belliyse Durum, Rota, Adım sayısı, Açıklama.<br>
 > **İSTEK:** [2. istek]
 
 ### Gerçek çıktı
